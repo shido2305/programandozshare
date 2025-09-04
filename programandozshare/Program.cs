@@ -20,15 +20,20 @@ namespace programandozshare
             Console.WriteLine("ingrese el primer numero");
             //guarar datos
             a = Convert.ToInt32(Console.ReadLine());
+
             //sñeccion de datos
             Console.WriteLine("ingrese el segundo numero");
+
             //guardar los datos
             b = Convert.ToInt32(Console.ReadLine());
             //proceso
             suma = a + b;
+
             //salida de datos
             Console.WriteLine("ña sumas es: " + suma);
             Console.WriteLine($"la suma de {a} + {b} = {suma}");
+
+
 
             //pausar para mostrar resultados
             Console.ReadKey();
